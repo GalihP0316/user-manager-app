@@ -80,7 +80,7 @@ import { useRouter } from 'vue-router'
 import axios from 'axios'
 
 // URL MockAPI project kamu (harus sama dengan UserList.vue)
-const API_URL = 'https://6a4a6bf2edfa6a2b5fd7d8df.mockapi.io/user'
+const API_URL = 'https://6a4a6bf2edfa6a2b5fd7d8df.mockapi.io/users'
 
 const router = useRouter()
 
