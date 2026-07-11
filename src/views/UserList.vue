@@ -95,7 +95,7 @@ import { ref, onMounted } from 'vue'
 import axios from 'axios'
 
 // URL MockAPI project kamu
-const API_URL = 'https://6a4a6bf2edfa6a2b5fd7d8df.mockapi.io/user'
+const API_URL = 'https://6a4a6bf2edfa6a2b5fd7d8df.mockapi.io/users'
 
 const users = ref([])
 const loading = ref(true)
